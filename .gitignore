@@ -1,0 +1,9 @@
+# Allow-list: only the website itself goes into this repo.
+# Spreadsheets, guides, drafts and AI images stay local.
+*
+!.gitignore
+!.nojekyll
+!index.html
+!thanks.html
+!assets/
+!assets/**
