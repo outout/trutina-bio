@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trutina Pharma — In Vivo Engineered Regulatory T Cells</title>
-<meta name="description" content="Trutina Pharma is developing precision-engineered, in vivo CAR-Treg therapies that direct the body's own regulatory T cells to resolve pathogenic inflammation — without ex vivo cell manufacturing.">
-<meta property="og:title" content="Trutina Pharma — In Vivo Engineered Regulatory T Cells">
+<title>Trutina Pharma | In Vivo Engineered Regulatory T Cells</title>
+<meta name="description" content="Trutina Pharma is developing precision-engineered, in vivo CAR-Treg therapies that direct the body's own regulatory T cells to resolve pathogenic inflammation, without ex vivo cell manufacturing.">
+<meta property="og:title" content="Trutina Pharma | In Vivo Engineered Regulatory T Cells">
 <meta property="og:description" content="Restoring immune balance from within. Precision-engineered in vivo CAR-Treg therapies for severe autoimmune and inflammatory disease.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="./assets/hero-immune.jpg">
@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
-   TRUTINA PHARMA — DESIGN TOKENS
+   TRUTINA PHARMA: DESIGN TOKENS
    This :root block is the brand system. Transcribe these exact
    values into Wix (Site Design → Colors / Text Themes).
    ============================================================ */
@@ -39,16 +39,16 @@
 
   /* --- Type colours --- */
   --ink:             #0E1D33;   /* headings, body on light */
-  --ink-muted:       #4A5A72;   /* secondary on light — 7.0:1 on white */
+  --ink-muted:       #4A5A72;   /* secondary on light: 7.0:1 on white */
   --on-dark:         #FFFFFF;
-  --on-dark-muted:   #B9C8DE;   /* secondary on navy — 9.3:1 */
+  --on-dark-muted:   #B9C8DE;   /* secondary on navy: 9.3:1 */
 
   /* --- Accent ---
      NOTE: white on #ED7D31 is only 2.77:1 and fails WCAG AA. Every filled
      accent surface therefore uses NAVY text (--on-accent) = 6.22:1. Do not
      set button text to white in Wix. */
   --accent:          #ED7D31;
-  --accent-hover:    #F0904C;   /* lighter on hover — 7.22:1 with navy text */
+  --accent-hover:    #F0904C;   /* lighter on hover: 7.22:1 with navy text */
   --on-accent:       #0B1B33;   /* text/icons on any accent fill */
   --accent-ink:      #7A3A0C;   /* accent-toned TEXT on light bg, 8.6:1 */
 
@@ -114,7 +114,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 :where(a,button,input,textarea,select):focus-visible{outline:3px solid var(--brand-blue-lt);outline-offset:3px;border-radius:4px}
 
 /* ============================================================
-   [WIX: Header — sticky, transparent over hero]
+   [WIX: Header: sticky, transparent over hero]
    ============================================================ */
 .hdr{position:fixed;inset:0 0 auto;z-index:100;transition:background .3s ease,box-shadow .3s ease,border-color .3s ease;
   border-bottom:1px solid transparent}
@@ -140,7 +140,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .burger svg{display:block}
 
 /* ============================================================
-   [WIX: Section 1 — Hero, full-bleed image + navy overlay]
+   [WIX: Section 1: Hero, full-bleed image + navy overlay]
    ============================================================ */
 .hero{position:relative;min-height:min(94vh,880px);display:flex;align-items:center;
   padding-block:clamp(140px,17vw,190px) clamp(72px,10vw,120px);background:var(--navy-900);overflow:hidden}
@@ -160,7 +160,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .hero-meta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
 
 /* ============================================================
-   [WIX: Section 2 — About: text column + 3 pillar cards]
+   [WIX: Section 2: About: text column + 3 pillar cards]
    ============================================================ */
 .about-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
   gap:clamp(40px,6vw,84px);align-items:start}
@@ -175,7 +175,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .pillar p{font-size:15.5px;line-height:1.6;color:var(--ink-muted)}
 
 /* ============================================================
-   [WIX: Section 3 — Science: schematic banner + feature cards]
+   [WIX: Section 3: Science: schematic banner + feature cards]
    ============================================================ */
 .schematic{margin-bottom:clamp(48px,6vw,72px)}
 .schematic-card{background:var(--white);border:1px solid var(--hair);border-radius:var(--radius);
@@ -200,7 +200,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .feat p{font-size:15.5px;line-height:1.6;color:var(--ink-muted)}
 
 /* ============================================================
-   [WIX: Section 4 — Pipeline table + phase bar]
+   [WIX: Section 4: Pipeline table + phase bar]
    ============================================================ */
 .pipe{border:1px solid var(--hair);border-radius:var(--radius);overflow:hidden;background:var(--white);box-shadow:var(--shadow-sm)}
 .pipe-head,.pipe-row{display:grid;grid-template-columns:1.1fr 1.5fr 2.2fr 1.5fr;gap:20px;
@@ -222,7 +222,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .ph-lbl span.on{color:var(--accent-ink)}
 
 /* ============================================================
-   [WIX: Section 5 — Team (PLACEHOLDER CONTENT — replace)]
+   [WIX: Section 5: Team (PLACEHOLDER CONTENT: replace)]
    ============================================================ */
 .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .member{text-align:left}
@@ -235,7 +235,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 .member p{font-size:14.5px;line-height:1.55;color:var(--ink-muted)}
 
 /* ============================================================
-   [WIX: Section 7 — Contact: form + details, navy background]
+   [WIX: Section 7: Contact: form + details, navy background]
    ============================================================ */
 .contact-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
   gap:clamp(40px,6vw,80px);align-items:start}
@@ -318,7 +318,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 <!-- ========== [WIX: Header] ========== -->
 <header class="hdr" id="hdr">
   <div class="hdr-in">
-    <a class="brand" href="#top" aria-label="Trutina Pharma — home">
+    <a class="brand" href="#top" aria-label="Trutina Pharma home">
       <img class="lg-light" src="./assets/trutina-logo-onDark.png" alt="Trutina Pharma">
       <img class="lg-dark"  src="./assets/trutina-logo.png"        alt="Trutina Pharma">
     </a>
@@ -338,7 +338,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 
 <main id="top">
 
-<!-- ========== [WIX: Section 1 — Hero] ========== -->
+<!-- ========== [WIX: Section 1: Hero] ========== -->
 <section class="hero">
   <div class="hero-bg">
     <img src="./assets/hero-immune.jpg" alt="Illustration of immune cells and signalling molecules in inflamed tissue" fetchpriority="high">
@@ -346,7 +346,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
   <div class="wrap">
     <p class="eyebrow">In vivo engineered regulatory T cells</p>
     <h1>Restoring immune balance <em>from within</em></h1>
-    <p class="lede">Trutina is developing precision-engineered <strong>in vivo CAR-Treg</strong> therapies that reprogram a patient's own T cells into durable, disease-responsive regulators — resolving pathogenic inflammation at its source, without ex vivo cell manufacturing.</p>
+    <p class="lede">Trutina is developing precision-engineered <strong>in vivo CAR-Treg</strong> therapies that reprogram a patient's own T cells into durable, disease-responsive regulators, resolving pathogenic inflammation at its source, without ex vivo cell manufacturing.</p>
     <div class="hero-cta">
       <a class="btn btn-accent" href="#science">Explore the science
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
@@ -361,7 +361,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
   </div>
 </section>
 
-<!-- ========== [WIX: Section 2 — About] ========== -->
+<!-- ========== [WIX: Section 2: About] ========== -->
 <section id="about">
   <div class="wrap">
     <div class="about-grid">
@@ -369,14 +369,14 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
         <p class="eyebrow">About Trutina</p>
         <h2>Pathogenic inflammation is the common thread. Regulatory T cells are the body&rsquo;s own answer.</h2>
         <p class="lede" style="margin-top:22px">Across a wide span of severe autoimmune and inflammatory disease, the underlying failure is the same: the immune system loses the ability to switch itself off.</p>
-        <p>Current therapies address this by suppressing immunity broadly — trading disease control for infection risk, chronic dosing and incomplete response. Regulatory T cells (Tregs) offer a fundamentally different route. They are the immune system&rsquo;s native brake, capable of resolving inflammation locally and restoring tolerance rather than blunting defence.</p>
-        <p>Realising that potential has required solving three problems at once: getting Tregs to the right tissue, keeping them stable once they arrive, and producing them at a cost and scale that reaches real patients. Trutina&rsquo;s platform is built to solve all three — by engineering Tregs directly inside the body.</p>
+        <p>Current therapies address this by suppressing immunity broadly, trading disease control for infection risk, chronic dosing and incomplete response. Regulatory T cells (Tregs) offer a fundamentally different route. They are the immune system&rsquo;s native brake, capable of resolving inflammation locally and restoring tolerance rather than blunting defence.</p>
+        <p>Realising that potential has required solving three problems at once: getting Tregs to the right tissue, keeping them stable once they arrive, and producing them at a cost and scale that reaches real patients. Trutina&rsquo;s platform is built to solve all three by engineering Tregs directly inside the body.</p>
       </div>
       <div class="pillars rv">
         <div class="pillar">
           <div class="pillar-k">01</div>
           <h3>High unmet need</h3>
-          <p>Directing Tregs to selectively suppress pathologic inflammation regardless of its source — in diseases where existing options consistently fall short.</p>
+          <p>Directing Tregs to selectively suppress pathologic inflammation regardless of its source, in diseases where existing options consistently fall short.</p>
         </div>
         <div class="pillar">
           <div class="pillar-k">02</div>
@@ -386,14 +386,14 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
         <div class="pillar">
           <div class="pillar-k">03</div>
           <h3>Scalable manufacturing</h3>
-          <p>An in vivo approach that removes ex vivo cell manufacturing from the critical path — enabling off-the-shelf simplicity, wider access and repeat dosing where needed.</p>
+          <p>An in vivo approach that removes ex vivo cell manufacturing from the critical path, enabling off-the-shelf simplicity, wider access and repeat dosing where needed.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== [WIX: Section 3 — Our Science] ========== -->
+<!-- ========== [WIX: Section 3: Our Science] ========== -->
 <section id="science" class="bg-tint">
   <div class="wrap">
     <div class="section-head rv">
@@ -434,7 +434,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
     <div class="feat-grid rv">
       <article class="feat">
         <h3>Direct in vivo reprogramming</h3>
-        <p>Cell-targeted delivery combined with lineage-restricted expression confines transgene activity to the intended T-cell population — no apheresis, no ex vivo expansion, no patient-specific batch.</p>
+        <p>Cell-targeted delivery combined with lineage-restricted expression confines transgene activity to the intended T-cell population: no apheresis, no ex vivo expansion, no patient-specific batch.</p>
       </article>
       <article class="feat">
         <h3>Dual-payload phenotypic stability</h3>
@@ -442,7 +442,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
       </article>
       <article class="feat">
         <h3>Proprietary cytokine circuit</h3>
-        <p>A selective cytokine module supports QTreg survival while acting in trans to expand endogenous Tregs — without the systemic toxicity of untargeted cytokine therapy.</p>
+        <p>A selective cytokine module supports QTreg survival while acting in trans to expand endogenous Tregs, without the systemic toxicity of untargeted cytokine therapy.</p>
       </article>
       <article class="feat">
         <h3>Inflammation-activated homing</h3>
@@ -454,13 +454,13 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
       </article>
       <article class="feat">
         <h3>Multimodal therapeutic response</h3>
-        <p>Suppressing hyper-inflammation, supporting repair of damaged tissue and resetting chronic autoimmunity — turning host T cells into self-sustaining regulators of immune homeostasis.</p>
+        <p>Suppressing hyper-inflammation, supporting repair of damaged tissue and resetting chronic autoimmunity, turning host T cells into self-sustaining regulators of immune homeostasis.</p>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ========== [WIX: Section 4 — Pipeline] ========== -->
+<!-- ========== [WIX: Section 4: Pipeline] ========== -->
 <section id="pipeline">
   <div class="wrap">
     <div class="section-head rv">
@@ -492,8 +492,8 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
   </div>
 </section>
 
-<!-- ========== [WIX: Section 5 — Team] ========== -->
-<!-- PLACEHOLDER CONTENT — replace names, titles, bios and photographs. -->
+<!-- ========== [WIX: Section 5: Team] ========== -->
+<!-- PLACEHOLDER CONTENT: replace names, titles, bios and photographs. -->
 <section id="team" class="bg-tint">
   <div class="wrap">
     <div class="section-head rv">
@@ -530,7 +530,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
   </div>
 </section>
 
-<!-- ========== [WIX: Section 6 — Contact] ========== -->
+<!-- ========== [WIX: Section 6: Contact] ========== -->
 <section id="contact" class="bg-navy">
   <div class="wrap">
     <div class="contact-grid">
@@ -645,8 +645,8 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
     if(!g('name')||!g('email')||!g('message')){
       note.textContent='Please complete name, email and message.'; note.style.color='#F6B98A'; return;
     }
-    var subject='Website enquiry — '+g('topic')+' — '+g('name');
-    var body=['Name: '+g('name'),'Email: '+g('email'),'Organisation: '+(g('org')||'—'),
+    var subject='Website enquiry: '+g('topic')+', '+g('name');
+    var body=['Name: '+g('name'),'Email: '+g('email'),'Organisation: '+(g('org')||'n/a'),
               'Reason: '+g('topic'),'','Message:',g('message')].join('\n');
     window.location.href='mailto:contactus@trutinapharma.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     note.textContent='Opening your email client…'; note.style.color='';
