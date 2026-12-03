@@ -311,6 +311,9 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
   .frow{grid-template-columns:1fr}
   .hero-cta .btn{flex:1 1 100%}
 }
+
+/* Hidden for now (not deleted): remove data-hide from an element, or this rule, to show it again. */
+[data-hide]{display:none!important}
 </style>
 </head>
 <body>
@@ -322,14 +325,14 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
       <img class="lg-light" src="./assets/trutina-logo-onDark.png" alt="Trutina Pharma">
       <img class="lg-dark"  src="./assets/trutina-logo.png"        alt="Trutina Pharma">
     </a>
-    <nav class="nav" id="nav" aria-label="Main">
+    <nav data-hide class="nav" id="nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#science">Science</a>
       <a href="#pipeline">Pipeline</a>
       <a href="#team">Team</a>
       <a class="btn btn-ghost-light" href="#contact">Contact us</a>
     </nav>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+    <button data-hide class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
         <path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
@@ -347,7 +350,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
     <p class="eyebrow">In vivo engineered regulatory T cells</p>
     <h1>Restoring immune balance <em>from within</em></h1>
     <p class="lede">Trutina is developing precision-engineered <strong>in vivo CAR-Treg</strong> therapies that reprogram a patient's own T cells into durable, disease-responsive regulators, resolving pathogenic inflammation at its source, without ex vivo cell manufacturing.</p>
-    <div class="hero-cta">
+    <div class="hero-cta" data-hide>
       <a class="btn btn-accent" href="#science">Explore the science
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
       </a>
@@ -362,7 +365,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 </section>
 
 <!-- ========== [WIX: Section 2: About] ========== -->
-<section id="about">
+<section data-hide id="about">
   <div class="wrap">
     <div class="about-grid">
       <div class="about-copy rv">
@@ -394,7 +397,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 </section>
 
 <!-- ========== [WIX: Section 3: Our Science] ========== -->
-<section id="science" class="bg-tint">
+<section data-hide id="science" class="bg-tint">
   <div class="wrap">
     <div class="section-head rv">
       <p class="eyebrow">Our science</p>
@@ -461,7 +464,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 </section>
 
 <!-- ========== [WIX: Section 4: Pipeline] ========== -->
-<section id="pipeline">
+<section data-hide id="pipeline">
   <div class="wrap">
     <div class="section-head rv">
       <p class="eyebrow">Pipeline</p>
@@ -494,7 +497,7 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
 
 <!-- ========== [WIX: Section 5: Team] ========== -->
 <!-- PLACEHOLDER CONTENT: replace names, titles, bios and photographs. -->
-<section id="team" class="bg-tint">
+<section data-hide id="team" class="bg-tint">
   <div class="wrap">
     <div class="section-head rv">
       <p class="eyebrow">Team</p>
@@ -591,8 +594,8 @@ h3,.h3{font-size:clamp(1.12rem,1.5vw,1.32rem);letter-spacing:-.015em;line-height
     <div class="ftr-top">
       <img src="./assets/trutina-logo-onDark.png" alt="Trutina Pharma">
       <nav class="ftr-nav" aria-label="Footer">
-        <a href="#about">About</a><a href="#science">Science</a><a href="#pipeline">Pipeline</a>
-        <a href="#team">Team</a><a href="#contact">Contact</a>
+        <a data-hide href="#about">About</a><a data-hide href="#science">Science</a><a data-hide href="#pipeline">Pipeline</a>
+        <a data-hide href="#team">Team</a><a data-hide href="#contact">Contact</a>
         <a href="mailto:contactus@trutinapharma.com">contactus@trutinapharma.com</a>
       </nav>
     </div>
